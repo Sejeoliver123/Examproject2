@@ -6,7 +6,7 @@ import java.sql.ResultSet;
 
 import java.util.List;
 import java.util.ArrayList;
-
+/*
 public class UserDAO implements IUser {
 
     @Override
@@ -96,3 +96,4 @@ public class UserDAO implements IUser {
         }
     }
 }
+*/
