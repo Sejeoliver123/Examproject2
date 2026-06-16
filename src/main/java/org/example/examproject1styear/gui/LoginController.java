@@ -21,6 +21,7 @@ public class LoginController {
 
 
     @FXML
-    private void onLoginButtonClick(ActionEvent actionEvent) {
+    private void handleLogin(ActionEvent actionEvent) {
+
     }
 }
