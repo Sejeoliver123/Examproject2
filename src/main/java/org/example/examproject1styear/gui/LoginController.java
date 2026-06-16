@@ -3,9 +3,8 @@ package org.example.examproject1styear.gui;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
-import javafx.scene.control.Label;
 
-public class HelloController {
+public class LoginController {
 
     @FXML
     private Button btnFile;
@@ -15,6 +14,10 @@ public class HelloController {
     private Button btnLogout;
     @FXML
     private Button btnCreateUser;
+    @FXML
+    private Button btnLogs;
+    @FXML
+    private Button btnscanning;
 
 
     @FXML
