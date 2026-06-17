@@ -3,25 +3,22 @@ package org.example.examproject1styear.gui;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
+import javafx.scene.control.TextField;
 
 public class LoginController {
 
-    @FXML
-    private Button btnFile;
-    @FXML
-    private Button btnSettings;
-    @FXML
-    private Button btnLogout;
-    @FXML
-    private Button btnCreateUser;
-    @FXML
-    private Button btnLogs;
-    @FXML
-    private Button btnscanning;
 
 
     @FXML
-    private void handleLogin(ActionEvent actionEvent) {
+    private TextField txtUsername;
+    @FXML
+    private Button btnLogin;
+    @FXML
+    private TextField txtpassword;
+
+
+    @FXML
+    private void Login(ActionEvent actionEvent) {
 
     }
 }

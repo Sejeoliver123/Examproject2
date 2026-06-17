@@ -5,13 +5,15 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.examproject1styear.gui.createUserController">
    <children>
-      <TextField layoutX="81.0" layoutY="65.0" />
-      <Text layoutX="14.0" layoutY="83.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Username: " />
-      <TextField layoutX="81.0" layoutY="113.0" />
-      <Text layoutX="14.0" layoutY="131.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mail:" wrappingWidth="51.58310890197754" />
-      <Button layoutX="7.0" layoutY="175.0" mnemonicParsing="false" text="Create User" />
+      <TextField layoutX="64.0" layoutY="109.0" />
+      <Text layoutX="22.0" layoutY="127.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mail:" wrappingWidth="29.34244728088379" />
+      <TextField layoutX="300.0" layoutY="73.0" />
+      <Text layoutX="258.0" layoutY="91.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Role:" />
+      <Button layoutX="22.0" layoutY="175.0" mnemonicParsing="false" text="Create User" />
+      <Button layoutX="534.0" layoutY="361.0" mnemonicParsing="false" text="cancel" />
+      <TextField layoutX="64.0" layoutY="73.0" />
+      <Text layoutX="22.0" layoutY="91.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name:" />
    </children>
 </AnchorPane>
